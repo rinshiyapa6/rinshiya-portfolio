@@ -8,3 +8,4 @@ psycopg==3.3.11
 psycopg-binary==3.3.11
 tzdata==2026.6
 Werkzeug==3.1.9
+gunicorn; platform_system != "Windows"
